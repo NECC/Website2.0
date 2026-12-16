@@ -300,8 +300,6 @@ export default function Home() {
 
                 <a
                   href="/socio"
-                  target="_blank"
-                  rel="noopener noreferrer"
                   className="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-lg border border-[#92B4D4]/30 bg-white/5 px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:border-[#92B4D4]/60 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#92B4D4]"
                 >
                   Tornar-me sócio
