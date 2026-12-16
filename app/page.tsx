@@ -208,8 +208,8 @@ export default function Home() {
             </Marquee>
           </div>
         </section>
-        <section className="mx-auto grid w-full max-w-400 grid-cols-1 gap-4 px-6 text-[#92B4D4] sm:px-10 lg:auto-rows-72 lg:grid-cols-2 lg:gap-6 lg:px-16 lg:py-20">
-          {/* Merchandising */}
+        <section className="mx-auto grid w-full max-w-400 grid-cols-1 gap-4 px-6 py-16 text-[#92B4D4] sm:px-10 lg:auto-rows-72 lg:grid-cols-2 lg:gap-6 lg:px-16 lg:py-20">
+          {/* Merchandising (só em desktop) */}
           <Reveal className="hidden lg:col-span-2 lg:block lg:h-full">
             <div className="group relative flex h-full items-center overflow-hidden rounded-2xl border border-white/10 bg-linear-to-br from-[#1A2640] to-[#111827] p-8 transition-colors hover:border-[#3B9EFF]/50 hover:from-[#1A2640]/90 hover:to-[#111827]/90">
               <div className="relative z-10 flex max-w-[55%] flex-col items-start gap-4">
@@ -251,9 +251,10 @@ export default function Home() {
             </div>
           </Reveal>
 
-          <Reveal delay={0.1} className="py-16 lg:hidden">
-            <div className="flex flex-col gap-5 rounded-2xl border border-[#3B9EFF]/20 bg-linear-to-br from-[#15428C] to-[#19283F] p-5 transition-colors duration-300 hover:border-[#3B9EFF]/50 sm:p-8">
-              <div className="flex flex-col gap-2 sm:gap-3">
+          {/* Torna-te sócio — um único cartão para todos os tamanhos */}
+          <Reveal delay={0.1} className="lg:h-full">
+            <div className="group relative flex h-full flex-col justify-center overflow-hidden rounded-2xl border border-[#3B9EFF]/20 bg-linear-to-br from-[#15428C] to-[#19283F] p-5 transition-colors duration-300 hover:border-[#3B9EFF]/50 sm:p-8">
+              <div className="flex flex-col items-start gap-4 sm:max-w-[60%]">
                 <h2 className="text-xl font-bold text-white sm:text-2xl">
                   Torna-te sócio
                 </h2>
@@ -262,65 +263,35 @@ export default function Home() {
                   Torna-te sócio do NECC e usufrui de descontos exclusivos nos
                   nossos parceiros e na nossa merchandising.
                 </p>
-              </div>
 
-              <div className="flex items-center justify-between gap-2">
-                <a
-                  href="https://forms.gle/nxgKMxYbd5zGGr247"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-[#92B4D4]/30 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:border-[#92B4D4]/60 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#92B4D4]"
-                >
-                  Tornar-me sócio
-                  <FaArrowRight />
-                </a>
+                <div className="flex w-full items-center justify-between gap-4">
+                  <a
+                    href="https://forms.gle/nxgKMxYbd5zGGr247"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-lg border border-[#92B4D4]/30 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:border-[#92B4D4]/60 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#92B4D4] sm:px-5"
+                  >
+                    Tornar-me sócio
+                    <FaArrowRight />
+                  </a>
 
-                <Image
-                  src="/card.png"
-                  alt="Cartão de sócio do NECC"
-                  width={400}
-                  height={250}
-                  className="h-auto w-20 object-contain sm:w-44"
-                />
+                  <Image
+                    src="/card.png"
+                    alt="Cartão de sócio do NECC"
+                    width={400}
+                    height={250}
+                    className="pointer-events-none h-auto w-20 shrink-0 object-contain transition-transform duration-300 group-hover:-rotate-3 sm:absolute sm:top-1/2 sm:right-6 sm:w-40 sm:-translate-y-1/2 xl:right-10 xl:w-50"
+                  />
+                </div>
               </div>
             </div>
           </Reveal>
 
-          <Reveal delay={0.1} className="hidden lg:block lg:h-full">
-            <div className="group relative flex h-full items-center overflow-hidden rounded-2xl border border-[#3B9EFF]/20 bg-linear-to-br from-[#15428C] to-[#19283F] p-8 transition-colors duration-300 hover:border-[#3B9EFF]/50">
-              <div className="relative z-10 flex max-w-[60%] flex-col items-start gap-4">
-                <h2 className="text-2xl font-bold text-white">
-                  Torna-te sócio
-                </h2>
-
-                <p className="max-w-md text-base leading-relaxed text-[#D0E1F3]">
-                  Torna-te sócio do NECC e usufrui de descontos exclusivos nos
-                  nossos parceiros e na nossa merchandising.
-                </p>
-
-                <a
-                  href="/socio"
-                  className="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-lg border border-[#92B4D4]/30 bg-white/5 px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:border-[#92B4D4]/60 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#92B4D4]"
-                >
-                  Tornar-me sócio
-                  <FaArrowRight />
-                </a>
-              </div>
-
-              <Image
-                src="/card.png"
-                alt="Cartão de sócio do NECC"
-                width={400}
-                height={250}
-                className="pointer-events-none absolute top-1/2 right-6 h-auto w-40 -translate-y-1/2 object-contain transition-transform duration-300 group-hover:-rotate-3 xl:right-10 xl:w-50"
-              />
-            </div>
-          </Reveal>
-
-          <Reveal delay={0.2} className="hidden lg:block lg:h-full">
-            <div className="group relative flex h-full items-center overflow-hidden rounded-2xl border border-white/10 bg-linear-to-br from-[#233047] to-[#19283F] p-8 transition-colors duration-300 hover:border-[#92B4D4]/40">
-              <div className="relative z-10 flex max-w-[60%] flex-col items-start gap-4">
-                <h2 className="text-2xl font-bold text-white">
+          {/* Torna-te colaborador — um único cartão para todos os tamanhos */}
+          <Reveal delay={0.2} className="lg:h-full">
+            <div className="group relative flex h-full flex-col justify-center overflow-hidden rounded-2xl border border-white/10 bg-linear-to-br from-[#233047] to-[#19283F] p-5 transition-colors duration-300 hover:border-[#92B4D4]/40 sm:p-8">
+              <div className="flex flex-col items-start gap-4 sm:max-w-[60%]">
+                <h2 className="text-xl font-bold text-white sm:text-2xl">
                   Torna-te colaborador
                 </h2>
 
@@ -330,22 +301,26 @@ export default function Home() {
                   académica.
                 </p>
 
-                <a
-                  href="colaborador"
-                  className="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-lg border border-[#92B4D4]/30 bg-white/5 px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:border-[#92B4D4]/60 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#92B4D4]"
-                >
-                  Tornar-me colaborador
-                  <FaArrowRight />
-                </a>
-              </div>
+                <div className="flex w-full items-center justify-between gap-4">
+                  <a
+                    href="https://forms.gle/GQwVzyqGpm2A6aAK8"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-lg border border-[#92B4D4]/30 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:border-[#92B4D4]/60 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#92B4D4] sm:px-5"
+                  >
+                    Tornar-me colaborador
+                    <FaArrowRight />
+                  </a>
 
-              <Image
-                src="/cardColaborador.png"
-                alt="Cartão de colaborador do NECC"
-                width={400}
-                height={500}
-                className="pointer-events-none absolute top-1/2 right-6 h-auto w-28 -translate-y-1/2 rotate-6 object-contain transition-transform duration-300 group-hover:rotate-12 xl:right-10 xl:w-36"
-              />
+                  <Image
+                    src="/cardColaborador.png"
+                    alt="Cartão de colaborador do NECC"
+                    width={400}
+                    height={500}
+                    className="pointer-events-none h-auto w-12 shrink-0 rotate-6 object-contain transition-transform duration-300 group-hover:rotate-12 sm:absolute sm:top-1/2 sm:right-6 sm:w-28 sm:-translate-y-1/2 xl:right-10 xl:w-36"
+                  />
+                </div>
+              </div>
             </div>
           </Reveal>
         </section>
