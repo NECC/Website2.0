@@ -149,22 +149,8 @@ function MbwayInfo() {
       >
         +351 934 415 133
       </a>{" "}
-      (Dinis Peixoto), com o teu nome e número mecanográfico na descrição ou passa na sala 1.03 do Edifício 7 para pagar em numerário.
-    </p>
-  );
-}
-
-function Duvidas() {
-  return (
-    <p className="text-sm text-[#92B4D4]">
-      Dúvidas? Contacta-nos por{" "}
-      <a
-        href="mailto:necc@di.uminho.pt"
-        className="text-white underline decoration-[#92B4D4]/40 underline-offset-4 hover:decoration-white"
-      >
-        necc@di.uminho.pt
-      </a>
-      .
+      (Dinis Peixoto), com o teu nome e número mecanográfico na descrição ou
+      passa na sala 1.03 do Edifício 7 para pagar em numerário.
     </p>
   );
 }
@@ -223,7 +209,16 @@ export default function SocioPage() {
                   <MbwayInfo />
                 </div>
 
-                <Duvidas />
+                <p className="text-sm text-[#92B4D4]">
+                  Dúvidas? Contacta-nos por{" "}
+                  <a
+                    href="mailto:necc@di.uminho.pt"
+                    className="text-white underline decoration-[#92B4D4]/40 underline-offset-4 hover:decoration-white"
+                  >
+                    necc@di.uminho.pt
+                  </a>{" "}
+                  ou aparece na sala do NECC (DI, sala 1.03).
+                </p>
               </div>
             </Reveal>
 
@@ -297,7 +292,16 @@ export default function SocioPage() {
               />
 
               <div className="mt-8 hidden border-t border-white/10 pt-6 lg:block">
-                <Duvidas />
+                <p className="text-sm text-[#92B4D4]">
+                  Dúvidas? Contacta-nos por{" "}
+                  <a
+                    href="mailto:necc@di.uminho.pt"
+                    className="text-white underline decoration-[#92B4D4]/40 underline-offset-4 hover:decoration-white"
+                  >
+                    necc@di.uminho.pt
+                  </a>{" "}
+                  ou aparece na sala do NECC (DI, sala 1.03).
+                </p>
               </div>
             </Reveal>
           </div>
@@ -504,7 +508,7 @@ function GoogleForm({
           Não foi possível enviar. Verifica a tua ligação e tenta outra vez.
         </p>
       )}
-      
+
       <div className="flex flex-col-reverse items-center justify-center gap-4 sm:flex-row">
         <button
           type="submit"

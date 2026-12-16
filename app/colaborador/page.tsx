@@ -141,21 +141,6 @@ const departamentos: { Icon: IconType; name: string; text: string }[] = [
   },
 ];
 
-function Duvidas() {
-  return (
-    <p className="text-sm text-[#92B4D4]">
-      Dúvidas? Contacta-nos por{" "}
-      <a
-        href="mailto:necc@di.uminho.pt"
-        className="text-white underline decoration-[#92B4D4]/40 underline-offset-4 hover:decoration-white"
-      >
-        necc@di.uminho.pt
-      </a>{" "}
-      ou aparece na sala do NECC (DI, sala 1.03).
-    </p>
-  );
-}
-
 function DepartamentoItem({
   Icon,
   name,
@@ -224,7 +209,16 @@ export default function ColaboradorPage() {
                   ))}
                 </ul>
 
-                <Duvidas />
+                <p className="text-sm text-[#92B4D4]">
+                  Dúvidas? Contacta-nos por{" "}
+                  <a
+                    href="mailto:necc@di.uminho.pt"
+                    className="text-white underline decoration-[#92B4D4]/40 underline-offset-4 hover:decoration-white"
+                  >
+                    necc@di.uminho.pt
+                  </a>{" "}
+                  ou aparece na sala do NECC (DI, sala 1.03).
+                </p>
               </div>
             </Reveal>
 
@@ -286,7 +280,16 @@ export default function ColaboradorPage() {
               />
 
               <div className="mt-8 hidden border-t border-white/10 pt-6 lg:block">
-                <Duvidas />
+                <p className="text-sm text-[#92B4D4]">
+                  Dúvidas? Contacta-nos por{" "}
+                  <a
+                    href="mailto:necc@di.uminho.pt"
+                    className="text-white underline decoration-[#92B4D4]/40 underline-offset-4 hover:decoration-white"
+                  >
+                    necc@di.uminho.pt
+                  </a>{" "}
+                  ou aparece na sala do NECC (DI, sala 1.03).
+                </p>
               </div>
             </Reveal>
           </div>
@@ -493,7 +496,7 @@ function GoogleForm({
           Não foi possível enviar. Verifica a tua ligação e tenta outra vez.
         </p>
       )}
-      
+
       <div className="flex flex-col-reverse items-center justify-center gap-4 sm:flex-row">
         <button
           type="submit"
