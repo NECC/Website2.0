@@ -613,7 +613,7 @@ function ChoiceInput({
                 checked
                   ? "border-[#3B9EFF]/70 bg-[#3B9EFF]/12 text-white"
                   : "border-[#92B4D4]/25 bg-white/5 text-[#D0E1F3] hover:border-[#92B4D4]/45"
-              } ${isOther && checked ? "sm:col-span-2" : ""}`}
+              } $}`}
             >
               <input
                 type={multi ? "checkbox" : "radio"}

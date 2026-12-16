@@ -19,12 +19,12 @@ const columns: FooterColumn[] = [
     links: [
       {
         label: "Torna-te sócio",
-        href: "https://forms.gle/nxgKMxYbd5zGGr247",
+        href: "/socio",
         external: true,
       },
       {
         label: "Torna-te colaborador",
-        href: "https://forms.gle/GQwVzyqGpm2A6aAK8",
+        href: "/colaborador",
         external: true,
       },
     ],
