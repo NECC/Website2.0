@@ -84,14 +84,6 @@ const colaboradorForm: FormConfig = {
       placeholder: "a123456",
     },
     {
-      kind: "radio",
-      entry: "entry.636297571",
-      label: "Curso",
-      required: true,
-      options: ["LCC"],
-      allowOther: true,
-    },
-    {
       kind: "tel",
       entry: "entry.1292920906",
       label: "Telemóvel",
@@ -494,10 +486,7 @@ function GoogleForm({
         </p>
       )}
 
-      <div className="flex flex-col-reverse gap-4 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-xs text-white/40">
-          <span className="text-[#3B9EFF]">*</span> Obrigatório
-        </p>
+      <div className="flex flex-col-reverse items-center justify-center gap-4 sm:flex-row">
         <button
           type="submit"
           disabled={status === "sending"}

@@ -89,14 +89,6 @@ const socioForm: FormConfig = {
       placeholder: "912 345 678",
     },
     {
-      kind: "radio",
-      entry: "entry.1125820345",
-      label: "Curso que frequentas",
-      required: true,
-      options: ["LCC"],
-      allowOther: true,
-    },
-    {
       kind: "text",
       entry: "entry.970359631",
       label: "Localidade",
