@@ -265,15 +265,13 @@ export default function Home() {
                 </p>
 
                 <div className="flex w-full items-center justify-between gap-4">
-                  <a
-                    href="https://forms.gle/nxgKMxYbd5zGGr247"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <Link
+                    href="/socio"
                     className="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-lg border border-[#92B4D4]/30 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:border-[#92B4D4]/60 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#92B4D4] sm:px-5"
                   >
                     Tornar-me sócio
                     <FaArrowRight />
-                  </a>
+                  </Link>
 
                   <Image
                     src="/card.png"
@@ -302,15 +300,13 @@ export default function Home() {
                 </p>
 
                 <div className="flex w-full items-center justify-between gap-4">
-                  <a
-                    href="https://forms.gle/GQwVzyqGpm2A6aAK8"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <Link
+                    href="/colaborador"
                     className="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-lg border border-[#92B4D4]/30 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:border-[#92B4D4]/60 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#92B4D4] sm:px-5"
                   >
                     Tornar-me colaborador
                     <FaArrowRight />
-                  </a>
+                  </Link>
 
                   <Image
                     src="/cardColaborador.png"
