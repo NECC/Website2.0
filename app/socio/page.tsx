@@ -89,6 +89,14 @@ const socioForm: FormConfig = {
       placeholder: "912 345 678",
     },
     {
+      kind: "radio",
+      entry: "entry.1125820345",
+      label: "Curso que frequentas",
+      required: true,
+      options: ["LCC"],
+      allowOther: true,
+    },
+    {
       kind: "text",
       entry: "entry.970359631",
       label: "Localidade",
@@ -496,11 +504,8 @@ function GoogleForm({
           Não foi possível enviar. Verifica a tua ligação e tenta outra vez.
         </p>
       )}
-
-      <div className="flex flex-col-reverse gap-4 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-xs text-white/40">
-          <span className="text-[#3B9EFF]">*</span> Obrigatório
-        </p>
+      
+      <div className="flex flex-col-reverse items-center justify-center gap-4 sm:flex-row">
         <button
           type="submit"
           disabled={status === "sending"}

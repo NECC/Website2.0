@@ -84,6 +84,14 @@ const colaboradorForm: FormConfig = {
       placeholder: "a123456",
     },
     {
+      kind: "radio",
+      entry: "entry.636297571",
+      label: "Curso",
+      required: true,
+      options: ["LCC"],
+      allowOther: true,
+    },
+    {
       kind: "tel",
       entry: "entry.1292920906",
       label: "Telemóvel",
@@ -485,7 +493,7 @@ function GoogleForm({
           Não foi possível enviar. Verifica a tua ligação e tenta outra vez.
         </p>
       )}
-
+      
       <div className="flex flex-col-reverse items-center justify-center gap-4 sm:flex-row">
         <button
           type="submit"
