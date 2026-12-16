@@ -287,11 +287,41 @@ export default function Home() {
             </div>
           </Reveal>
 
-          {/* Torna-te colaborador — um único cartão para todos os tamanhos */}
-          <Reveal delay={0.2} className="lg:h-full">
-            <div className="group relative flex h-full flex-col justify-center overflow-hidden rounded-2xl border border-white/10 bg-linear-to-br from-[#233047] to-[#19283F] p-5 transition-colors duration-300 hover:border-[#92B4D4]/40 sm:p-8">
-              <div className="flex flex-col items-start gap-4 sm:max-w-[60%]">
-                <h2 className="text-xl font-bold text-white sm:text-2xl">
+          <Reveal delay={0.1} className="hidden lg:block lg:h-full">
+            <div className="group relative flex h-full items-center overflow-hidden rounded-2xl border border-[#3B9EFF]/20 bg-linear-to-br from-[#15428C] to-[#19283F] p-8 transition-colors duration-300 hover:border-[#3B9EFF]/50">
+              <div className="relative z-10 flex max-w-[60%] flex-col items-start gap-4">
+                <h2 className="text-2xl font-bold text-white">
+                  Torna-te sócio
+                </h2>
+
+                <p className="max-w-md text-base leading-relaxed text-[#D0E1F3]">
+                  Torna-te sócio do NECC e usufrui de descontos exclusivos nos
+                  nossos parceiros e na nossa merchandising.
+                </p>
+
+                <a
+                  href="/socio"
+                  className="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-lg border border-[#92B4D4]/30 bg-white/5 px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:border-[#92B4D4]/60 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#92B4D4]"
+                >
+                  Tornar-me sócio
+                  <FaArrowRight />
+                </a>
+              </div>
+
+              <Image
+                src="/card.png"
+                alt="Cartão de sócio do NECC"
+                width={400}
+                height={250}
+                className="pointer-events-none absolute top-1/2 right-6 h-auto w-40 -translate-y-1/2 object-contain transition-transform duration-300 group-hover:-rotate-3 xl:right-10 xl:w-50"
+              />
+            </div>
+          </Reveal>
+
+          <Reveal delay={0.2} className="hidden lg:block lg:h-full">
+            <div className="group relative flex h-full items-center overflow-hidden rounded-2xl border border-white/10 bg-linear-to-br from-[#233047] to-[#19283F] p-8 transition-colors duration-300 hover:border-[#92B4D4]/40">
+              <div className="relative z-10 flex max-w-[60%] flex-col items-start gap-4">
+                <h2 className="text-2xl font-bold text-white">
                   Torna-te colaborador
                 </h2>
 
@@ -301,16 +331,14 @@ export default function Home() {
                   académica.
                 </p>
 
-                <div className="flex w-full items-center justify-between gap-4">
-                  <a
-                    href="https://forms.gle/GQwVzyqGpm2A6aAK8"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-lg border border-[#92B4D4]/30 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:border-[#92B4D4]/60 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#92B4D4] sm:px-5"
-                  >
-                    Tornar-me colaborador
-                    <FaArrowRight />
-                  </a>
+                <a
+                  href="colaborador"
+                  className="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-lg border border-[#92B4D4]/30 bg-white/5 px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:border-[#92B4D4]/60 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#92B4D4]"
+                >
+                  Tornar-me colaborador
+                  <FaArrowRight />
+                </a>
+              </div>
 
                   <Image
                     src="/cardColaborador.png"
