@@ -26,10 +26,8 @@ export const teamData: TeamData = {
       { role: "Diretor", name: "Carlos Fernandes", imgUrl: "/images/team/member12.png" },
       { role: "Co-diretor", name: "Afonso Fernandes", imgUrl: "/images/team/member13.png" },
       { role: "Integrante", name: "João Taveira", imgUrl: "/images/team/member14.png" },
-      { role: "Integrante", name: "Roberto Esteves", imgUrl: "/images/team/member15.png" },
       { role: "Integrante", name: "Mossi Grachane", imgUrl: "/images/team/member16.png" },
-      { role: "Integrante", name: "Pedro Silva", imgUrl: "/images/team/member17.png" },
-
+      
     ],
     pedagogico: [
       { role: "Diretor", name: "Pedro Rosa", imgUrl: "/images/team/member18.png" },
@@ -37,6 +35,8 @@ export const teamData: TeamData = {
       { role: "Integrante", name: "Bruno Freitas", imgUrl: "/images/team/member20.png" },
       { role: "Integrante", name: "Leonor Sousa", imgUrl: "/images/team/member21.png" },
       { role: "Integrante", name: "Gonçalo Sousa", imgUrl: "/images/team/member22.png" },
+      { role: "Integrante", name: "Pedro Silva", imgUrl: "/images/team/member17.png" },
+      { role: "Integrante", name: "Roberto Esteves", imgUrl: "/images/team/member15.png" },
     ],
     
     recreativo: [

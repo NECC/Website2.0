@@ -19,13 +19,11 @@ const columns: FooterColumn[] = [
     links: [
       {
         label: "Torna-te sócio",
-        href: "https://forms.gle/nxgKMxYbd5zGGr247",
-        external: true,
+        href: "/socio",
       },
       {
         label: "Torna-te colaborador",
-        href: "https://forms.gle/GQwVzyqGpm2A6aAK8",
-        external: true,
+        href: "/colaborador",
       },
     ],
   },
@@ -38,8 +36,8 @@ const columns: FooterColumn[] = [
         external: true,
       },
       {
-        label: "Necchange",
-        href: "https://necchange.necc.di.uminho.pt",
+        label: "Calendário de eventos",
+        href: "https://calendario.necc.pt",
         external: true,
       },
     ],
